@@ -1,6 +1,7 @@
 Welcome to the madaaru wiki!  
 
 # DependencyServiceを呼び出す方法
+DependencyServiceとは、Formsで実装できない機能を、iOS,Androidそれぞれにネイティブで実装して,それを同じコードで呼べるようにしたもの
 
 ## トースト通知
 DependencyService.Get<IMyFormsToast>().Show("Write " + string + "Messege here");  

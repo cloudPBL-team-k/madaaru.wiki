@@ -47,34 +47,40 @@ Mainページ
 
 # 各ページの役割について
 
+ページの遷移先については写真を見たほうがわかりやすいです
+
 ### App
 アプリ起動して呼ばれる最初のクラス  
 最初に表示するページ(LoginPage)をここで呼ぶ
 
 ### LoginPage
-Loginするページ
+Loginするページ  
+MainPageを呼ぶ
 
 ### MainPage
 購入済みリスト(BoughtListPage)、買うものリスト(BuyThingListPage)、Log-in,Log-outなどのボタンを配置
 
 ### BoughtListPage
 購入済みの商品のリストを表示  
-購入したものを登録するための＋ボタンを配置
+購入したものを登録するための＋ボタンを配置  
+＋ボタンでChoiceShopPageを呼ぶ
 
 ### ChoiceShopPage
 店の一覧を表示（選択可能にする）  
-登録する商品の買った店を選択する
+登録する商品の買った店を選択する  
+選択した店の情報を持って次のページに行く
 
 ### ScanBoughtThingPage
 ただのスキャンページ
 
 ### ManualInputBoughtThingPage
 サーバがjancodeで商品名を取得できなかった場合、ユーザに商品名等を編集してもらう
-
+BoughtThingResultEditPageに遷移
 
 ### BoughtThingResultEditPage
 商品名の結果を表示する  
 商品の個数を入力してもらう
+BoughtThingConcernPageへ
 
 
 ### BoughtThingConcernPage
@@ -99,16 +105,16 @@ Postのタイミングをよく考えること
 ### ChoiceFromBoughtThingPage
 データベースからuserIDを元に過去に登録した商品を検索し、引っ張ってくる  
 それらをリスト表示して１つ選択できるようにする  
-商品情報を整えられたらそれを持ってConcernBuyThingPageに遷移する
+商品情報を作ったらそれを持ってConcernBuyThingPageに遷移する
 
 ### ScanBuyThingPage
 スキャンして商品名を引っ張ってくる  
 nullの場合下の(ManualInputBuyThingPage)ページに遷移する  
-商品情報を整えられたらそれを持ってConcernBuyThingPageに遷移する
+商品情報を作ったらそれを持ってConcernBuyThingPageに遷移する
 
 ### ManualInputBuyThingPage
 自分で入力するためのUIページ  
-商品情報を整えられたらそれを持ってConcernBuyThingPageに遷移する
+商品情報を作ったらそれを持ってConcernBuyThingPageに遷移する
 
 ### ConcernBuyThingPage
 内容の確認画面  

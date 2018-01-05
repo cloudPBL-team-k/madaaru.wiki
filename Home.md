@@ -62,7 +62,7 @@ Loginするページ
 購入したものを登録するための＋ボタンを配置
 
 ### ChoiceShopPage
-店の一覧を表示（選択可能にする）
+店の一覧を表示（選択可能にする）  
 登録する商品の買った店を選択する
 
 ### ScanBoughtThingPage
@@ -89,30 +89,31 @@ Postのタイミングをよく考えること
 
 ### BuyThingListPage
 買うものリストを表示  
-買うものリストを追加するための＋ボタンを配置
+買うものリストを追加するための＋ボタンを配置  
 +ボタンが押されたらしたに書いてあるDisplayActionSheetを呼ぶ
 
 ### DisplayActionSheet(新規作成方法を選択する用)
-「すでにあるリスト」「スキャンから」「自分で入力」の３選択肢を表示
+「すでにあるリスト」「スキャンから」「自分で入力」の３選択肢を表示  
 それぞれの選択肢に対応したページに遷移する
 
 ### ChoiceFromBoughtThingPage
-データベースからuserIDを元に過去に登録した商品を検索し、引っ張ってくる
-それらをリスト表示して１つ選択できるようにする。
+データベースからuserIDを元に過去に登録した商品を検索し、引っ張ってくる  
+それらをリスト表示して１つ選択できるようにする  
 商品情報を整えられたらそれを持ってConcernBuyThingPageに遷移する
 
 ### ScanBuyThingPage
-スキャンして商品名を引っ張ってくる
-nullの場合下の(ManualInputBuyThingPage)ページに遷移する
+スキャンして商品名を引っ張ってくる  
+nullの場合下の(ManualInputBuyThingPage)ページに遷移する  
 商品情報を整えられたらそれを持ってConcernBuyThingPageに遷移する
 
 ### ManualInputBuyThingPage
-自分で入力するためのUIページ
+自分で入力するためのUIページ  
 商品情報を整えられたらそれを持ってConcernBuyThingPageに遷移する
+
 ### ConcernBuyThingPage
-内容の確認画面
-「もう一度」「OK」ボタンを配置
-「もう一度の場合」は直ぐに買うものリストページ(BuyThingListPage)に遷移する
+内容の確認画面  
+「もう一度」「OK」ボタンを配置  
+「もう一度の場合」は直ぐに買うものリストページ(BuyThingListPage)に遷移する  
 「OK」の場合は、PostしてDisplayAlartでPostの処理が完了したことを知らせてBuyThingListPageに遷移する
 
 ### DisplayAlart(サーバに登録が完了したことを知らせる用)
